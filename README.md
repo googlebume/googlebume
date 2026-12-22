@@ -1,60 +1,26 @@
-<h1 align="center">Hi, I'm Serhii Duzia 👋</h1>
-<h3 align="center">Fullstack Developer · React & NestJS</h3>
-
-<p align="center">
-  🎯 Turning complex business logic clean & scalable
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img alt="Serhii Duzia, Full-Stack Engineer, AI-Driven Development" src="./assets/header-light.svg" width="100%">
+</picture>
 </p>
 
----
+I build products end to end in Go, TypeScript and Python: backends, web, mobile and AI agents.
 
-### 📫 Contact
+<a href="https://t.me/googlebume"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-0969DA?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjQuNCA1LjggMTMuNiAxMy42Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTYuOTA2IDcuMjI0Yy4xLS4wMDIuMzIxLjAyMy40NjUuMTRhLjUwNi41MDYgMCAwIDEgLjE3MS4zMjVjLjAxNi4wOTMuMDM2LjMwNi4wMi40NzItLjE4IDEuODk4LS45NjIgNi41MDItMS4zNiA4LjYyNy0uMTY4LjktLjQ5OSAxLjIwMS0uODIgMS4yMy0uNjk2LjA2NS0xLjIyNS0uNDYtMS45LS45MDItMS4wNTYtLjY5My0xLjY1My0xLjEyNC0yLjY3OC0xLjgtMS4xODUtLjc4LS40MTctMS4yMS4yNTgtMS45MS4xNzctLjE4NCAzLjI0Ny0yLjk3NyAzLjMwNy0zLjIzLjAwNy0uMDMyLjAxNC0uMTUtLjA1Ni0uMjEycy0uMTc0LS4wNDEtLjI0OS0uMDI0Yy0uMTA2LjAyNC0xLjc5MyAxLjE0LTUuMDYxIDMuMzQ1LS40OC4zMy0uOTEzLjQ5LTEuMzAyLjQ4LS40MjgtLjAwOC0xLjI1Mi0uMjQxLTEuODY1LS40NC0uNzUyLS4yNDUtMS4zNDktLjM3NC0xLjI5Ny0uNzg5LjAyNy0uMjE2LjMyNS0uNDM3Ljg5My0uNjYzIDMuNDk4LTEuNTI0IDUuODMtMi41MjkgNi45OTgtMy4wMTQgMy4zMzItMS4zODYgNC4wMjUtMS42MjcgNC40NzYtMS42MzV6Ii8%2BPC9zdmc%2B"></a>
+<a href="https://www.linkedin.com/in/serhiy-duzia-257809348/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969DA?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D"></a>
+<a href="mailto:duzasergej@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0969DA?style=flat-square&logo=gmail&logoColor=white"></a>
 
-<div>
-  <a target="_blank" href="https://t.me/googlebume">
-    <img alt="telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-  </a>
-  <a target="_blank" href="mailto:duzasergej@gmail.com">
-    <img alt="email" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a target="_blank" href="https://www.linkedin.com/in/serhiy-duzia-257809348/">
-    <img alt="linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</div>
+### What I build
 
----
+- **[voice-call-core](https://github.com/googlebume/voice-call-core)**: self-hosted core for AI voice calls in the browser and over the phone. Go server, TypeScript agent, LiveKit, with queueing, usage billing and recovery after dropped connections.
+- **Voice AI training platform** (commercial, primary developer): Go microservices over gRPC, React micro-frontends, a Python RAG service, and an interface in six languages.
+- **MCP connectors**: servers that give Claude and other AI clients secure access to ERP, banking, telephony and messaging systems.
 
-### 🧠 Core Stack
-
-<div>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-</div>
-
-### 🧩 Also working with
-
-<sub><b>AI:</b> AI Integration · AI-assisted dev · Prompt Engineering</sub>
-
-<br>
-
-<sub><b>Frontend:</b> Angular · React Native · Ionic · Redux Toolkit · Vite · Webpack · SCSS Modules</sub>
-
-<br>
-
-<sub><b>Backend & Infra:</b> Redis · Firebase · Google Cloud Console · JWT / OAuth 2.0 · REST API / OpenAPI · Vercel · Railway · Fly · DigitalOcean</sub>
-
-<br>
-
-<sub><b>Tools:</b> Linux · Python · n8n · Insomnia · Resend · Jest · Git · Figma</sub>
-
----
-
-### 🏗️ Architecture & Practices
-
-<sub>
-DDD · CQRS · Hexagonal Architecture · SOLID · GRASP · GoF Patterns
-</sub>
+<table>
+  <tr><td><b>Backend</b></td><td>Go · Node.js · NestJS · Python · FastAPI · gRPC · REST</td></tr>
+  <tr><td><b>AI</b></td><td>LiveKit · WebRTC · OpenAI Realtime · Gemini Live · LangGraph · RAG · MCP</td></tr>
+  <tr><td><b>Web &amp; mobile</b></td><td>React · Next.js · Angular · Tailwind CSS · React Native · Capacitor · Ionic</td></tr>
+  <tr><td><b>Data &amp; infra</b></td><td>PostgreSQL · Redis · Qdrant · MongoDB · Docker · GitHub Actions · Linux</td></tr>
+  <tr><td><b>Architecture</b></td><td>Microservices · Micro-frontends · DDD · CQRS · Hexagonal · Feature-Sliced Design</td></tr>
+</table>
